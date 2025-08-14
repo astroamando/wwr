@@ -1,0 +1,37 @@
+/* Color pallette: black: 0A0908, forest green: 22333B, cream: EAE0D5, beige: C6AC8F, brown: 5E503F */
+/* color pallette URL: https://coolors.co/daffed-eae0d5-c6ac8f-22333b-5e503f */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary-color: #EAE0D5;
+    --secondary-color: #C6AC8F;
+    --accent1-color: #22333B;
+    --accent2-color: #5E503F;
+    --heading-font: "Roboto Slab", serif;
+    --text-font: "Luxurious Roman", serif;
+}
+
+body {
+    font-family: var(--text-font);
+    font-weight: 400;
+    color: var(--accent1-color);
+}
+
+header, main, footer {
+    width: 840px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+}
+
